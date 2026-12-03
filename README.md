@@ -1,154 +1,309 @@
 <div align="center">
-<img src="docs/images/ester-icon.png" width="88" alt="Ester Studio 图标">
+
+<img src="docs/images/ester-icon.png" width="76" alt="Ester Studio">
 
 # Ester Studio
 
-**分子与晶体建模、计算输入、反应路径和结果分析工作台**
+**把建模、计算、分析与发表级出图，收进同一个 Windows 本地工作台。**
 
-源码公开 · 非商业用途免费 · Windows x64 便携版
+2D/3D 与晶体建模 · 指尖实时物理操控 · 毫秒级神经网络势 · 构象与反应路径 · `.cub` 与波函数绘图 · 内置 AI 助手 / MCP / Skill
 
-[如何引用](#推荐引用) · [下载 Windows 便携版](https://github.com/Ahey1/Ester-Studio/releases/download/v2.1.4/Ester-Studio-v2.1.4-Windows-x64.zip) · [下载完整源码](https://github.com/Ahey1/Ester-Studio/releases/download/v2.1.4/Ester-Studio-v2.1.4-source-code.zip) · [2.1.4 更新与校验](https://github.com/Ahey1/Ester-Studio/releases/tag/v2.1.4) · [轨道与静电势](#实算图例与结构外观) · [数据图](#数据图)
+<p>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-Windows-x64.zip"><strong>下载 Windows 便携版 (v2.2.1)</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1">更新说明与校验</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://space.bilibili.com/3493133310495553">B 站演示视频</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#引用与许可">BibTeX 引用</a>
+  &nbsp;&middot;&nbsp;
+  <a href="README_EN.md">English</a>
+</p>
+
+<p><sub>源码公开 · 非商业用途免费 · Windows x64 解压即用 · 内置 GFN0/1/2-xTB 与 GFN-FF · 本地按需 102 元素神经网络势</sub></p>
 
 </div>
 
-## 推荐引用
-
-> Zhang, Z. *Ester Studio*, version 2.1.4 [computer software]. GitHub, 2026. [2.1.4 发布页](https://github.com/Ahey1/Ester-Studio/releases/tag/v2.1.4)
-
-**请在参考文献中注明实际使用的 Ester Studio 版本。** 发表论文时，请说明软件用于哪一步。期刊条件允许时，请尽量在正文中标注引用。
-
 <p align="center">
-  <a href="docs/images/showcase/dopamine-es-default.png"><img src="docs/images/showcase/dopamine-es-default.png" width="23%" align="middle" alt="多巴胺 · ES 内置"></a>
-  <a href="docs/images/showcase/adamantane-cpk.png"><img src="docs/images/showcase/adamantane-cpk.png" width="23%" align="middle" alt="金刚烷 · CPK 球棍"></a>
-  <a href="docs/images/showcase/water-cage-pastel.png"><img src="docs/images/showcase/water-cage-pastel.png" width="23%" align="middle" alt="水笼 · 粉彩球棍"></a>
-  <a href="docs/images/showcase/crown-space.png"><img src="docs/images/showcase/crown-space.png" width="23%" align="middle" alt="18-冠-6 · 空间填充"></a>
-  <br>多巴胺 · ES 内置 · 金刚烷 · CPK 球棍 · 水笼 · 粉彩球棍 · 18-冠-6 · 空间填充
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-hero-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-hero-light.png">
+    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.1 昼夜自适应主工作台">
+  </picture>
 </p>
 
-## 工作台预览
+| 核心能力 | 在 Ester Studio 里直接完成 |
+| :--- | :--- |
+| **建模与量化输入** | 2D 手绘/离线识图转 3D、周期晶胞编辑，实时光纤联动生成 Gaussian / ORCA 输入文件 |
+| **指尖实时物理操控** | 鼠标揪住原子或基团做 40 ms 实时松弛，挂恒力（pN）、弹簧与软边界做拉伸压缩形变 |
+| **内置 xTB + 神经网络势** | 解压自带 `GFN0/1/2-xTB` 与 `GFN-FF`；按需下载 `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE`（102 元素，热态低至 1.1 ms）及 `AnySolv` 隐式溶剂 |
+| **构象搜索与势能面** | 组合采样、批量优化与归簇（单构象失败不拖停）；支持内坐标扫描、CI-NEB、FSM、双端 GSM、过渡态与 IRC 轨迹联动 |
+| **波函数、`.cub` 与发表级出图** | 直连 Multiwfn 50+ 实空间函数，一站做 Δρ 运算、2D 等高线切片、1D 剖面、ESP / IRI / Hirshfeld、多套 3D 预设与光谱副图，自动导出规范参考文献 |
+| **内置 AI 助手、MCP 与 Skill** | 窗口内自然语言直接驱动建模、优化、找过渡态与出图；开放 120+ 工具 MCP 并随包附带可单独安装的 Ester Studio Skill，外部 Agent 装上即用 |
+| **现代昼夜仪器界面** | 8 套昼夜双模皮肤（出厂「苹果通透」+ 三阶哑光 Dark Studio）与 7 套可调克制动效，数据全留在本地 `.es` 项目目录 |
+
+---
+
+## 一、建模、指尖实时形变与输入准备
+
+在三维视口里搭分子、改周期晶胞，或者画完二维结构、拍照识图直接出三维初猜，建完就能顺手生成 Gaussian / ORCA 输入文件，不用在建模器和文本编辑器之间反复倒坐标。
+
+需要调整复杂构型或做力学拉伸时，切进**指尖建模**：后台常驻 xTB 或毫秒级神经网络势，鼠标揪住原子、基团或内坐标（键长/键角/二面角）拖动，其余骨架按 **40 ms 实时交互预算**同步物理松弛，松手自动继续收敛；也能直接在视口里挂拉伸箭头（恒力 pN / 弹簧 eV/Å²）与平面/球形/圆柱软边界，拖动手柄或磁吸到原子跑步进优化与受控 MD。
 
 <p align="center">
-  <a href="docs/images/showcase/workbench-modeling-es-default.png"><img src="docs/images/showcase/workbench-modeling-es-default.png" width="23%" align="middle" alt="ES 默认建模"></a>
-  <a href="docs/images/showcase/workbench-periodic.png"><img src="docs/images/showcase/workbench-periodic.png" width="23%" align="middle" alt="周期晶体"></a>
-  <a href="docs/images/showcase/workbench-conformer.png"><img src="docs/images/showcase/workbench-conformer.png" width="23%" align="middle" alt="构象搜索"></a>
-  <a href="docs/images/showcase/workbench-wavefunction.png"><img src="docs/images/showcase/workbench-wavefunction.png" width="23%" align="middle" alt="波函数后处理"></a>
-  <br>ES 默认建模 · 周期晶体 · 构象搜索 · 波函数后处理
-</p>
-
-<p align="center">
-  <a href="docs/images/showcase/workbench-infrared.png"><img src="docs/images/showcase/workbench-infrared.png" width="23%" align="middle" alt="振动与红外分析"></a>
-  <a href="docs/images/showcase/workbench-irc.png"><img src="docs/images/showcase/workbench-irc.png" width="23%" align="middle" alt="IRC 反应路径"></a>
-  <a href="docs/images/showcase/workbench-irc.gif"><img src="docs/images/showcase/workbench-irc.gif" width="23%" align="middle" alt="IRC 切帧实录"></a>
-  <a href="docs/images/showcase/workbench-modeling.png"><img src="docs/images/showcase/workbench-modeling.png" width="23%" align="middle" alt="VMD 风格建模"></a>
-  <br>振动与红外分析 · IRC 反应路径 · IRC 切帧实录 · VMD 风格建模
-</p>
-
-- **建模与输入。** 编辑分子、晶体和片段，从二维结构生成三维初猜，准备 Gaussian 与 ORCA 输入。
-- **构象与轨迹。** 组合采样、逐级优化和归簇，播放轨迹时查看逐帧连接、晶胞及冻结原子。
-- **反应路径与后处理。** 运行适用的内坐标扫描、CI-NEB、FSM 或双端 GSM，分析 TS、振动、IRC 和波函数。
-
-2.1.4 支持昼夜界面和独立三维画布底色，改进构象批量优化、标签管理及助手的过渡态与 IRC 工作流。
-
-[查看 2.1.4 的完整更新](https://github.com/Ahey1/Ester-Studio/releases/tag/v2.1.4)
-
-## 实算图例与结构外观
-
-### ES 默认轨道与表面静电势
-
-<p align="center">
-  <a href="docs/images/showcase/dopamine-homo.png"><img src="docs/images/showcase/dopamine-homo.png" width="23%" align="middle" alt="多巴胺 HOMO"></a>
-  <a href="docs/images/showcase/dopamine-lumo.png"><img src="docs/images/showcase/dopamine-lumo.png" width="23%" align="middle" alt="多巴胺 LUMO"></a>
-  <a href="docs/images/showcase/dopamine-esp-arial.png"><img src="docs/images/showcase/dopamine-esp-arial.png" width="23%" align="middle" alt="分子表面静电势（ESP）着色"></a>
-  <a href="docs/images/showcase/dopamine-density.png"><img src="docs/images/showcase/dopamine-density.png" width="23%" align="middle" alt="多巴胺电子密度"></a>
-  <br>多巴胺 HOMO · 多巴胺 LUMO · 分子表面静电势（ESP）着色 · 多巴胺电子密度
-</p>
-
-### 相互作用与结构预设
-
-<p align="center">
-  <a href="docs/images/showcase/benzene-stack-iri-arial.png"><img src="docs/images/showcase/benzene-stack-iri-arial.png" width="23%" align="middle" alt="苯二聚体 IRI"></a>
-  <a href="docs/images/showcase/benzene-stack-igmh-arial.png"><img src="docs/images/showcase/benzene-stack-igmh-arial.png" width="23%" align="middle" alt="苯二聚体 IGMH"></a>
-  <a href="docs/images/showcase/water-cage-hirshfeld-arial.png"><img src="docs/images/showcase/water-cage-hirshfeld-arial.png" width="23%" align="middle" alt="水笼 Hirshfeld 表面"></a>
-  <a href="docs/images/showcase/caffeine-pearl.png"><img src="docs/images/showcase/caffeine-pearl.png" width="23%" align="middle" alt="咖啡因 · 铜棕珠光"></a>
-  <br>苯二聚体 IRI · 苯二聚体 IGMH · 水笼 Hirshfeld 表面 · 咖啡因 · 铜棕珠光
+  <img src="docs/images/v221/v221-fingertip-demo.gif" width="100%" alt="指尖建模 3D 手柄拖拽与软边界磁吸实录">
+  <br><sub>3D 矢量手柄实时拖拽与平面软边界磁吸原子实录</sub>
 </p>
 
 <p align="center">
-  <a href="docs/images/showcase/dopamine-homo-vesta.png"><img src="docs/images/showcase/dopamine-homo-vesta.png" width="23%" align="middle" alt="VESTA 风格 HOMO"></a>
-  <a href="docs/images/showcase/dopamine-density-vesta.png"><img src="docs/images/showcase/dopamine-density-vesta.png" width="23%" align="middle" alt="VESTA 风格电子密度"></a>
-  <a href="docs/images/showcase/trp-cage-vmd.png"><img src="docs/images/showcase/trp-cage-vmd.png" width="23%" align="middle" alt="Trp-cage · VMD 青碳"></a>
-  <a href="docs/images/showcase/diamond-vmd.png"><img src="docs/images/showcase/diamond-vmd.png" width="23%" align="middle" alt="金刚石 · VMD 青碳"></a>
-  <br>VESTA 风格 HOMO · VESTA 风格电子密度 · Trp-cage · VMD 青碳 · 金刚石 · VMD 青碳
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-fingertip-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-fingertip-light.png">
+    <img src="docs/images/v221/v221-fingertip-light.png" width="100%" alt="指尖交互建模昼夜工作台">
+  </picture>
+</p>
+
+### 分子、大分子与周期晶体渲染
+
+<table>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/adamantane-cpk.png"><img src="docs/images/showcase/adamantane-cpk.png" width="100%" alt="金刚烷 CPK 球棍"></a><br>
+      <sub>金刚烷 · CPK 球棍</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/crown-space.png"><img src="docs/images/showcase/crown-space.png" width="100%" alt="18-冠-6 空间填充"></a><br>
+      <sub>18-冠-6 · 空间填充</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/trp-cage-vmd.png"><img src="docs/images/showcase/trp-cage-vmd.png" width="100%" alt="Trp-cage VMD 青碳"></a><br>
+      <sub>Trp-cage · VMD 青碳</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/barium-titanate-crystal.png"><img src="docs/images/showcase/barium-titanate-crystal.png" width="100%" alt="立方 BaTiO3 晶胞"></a><br>
+      <sub>立方 BaTiO₃ 晶胞</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/copper-111-crystal.png"><img src="docs/images/showcase/copper-111-crystal.png" width="100%" alt="Cu(111) 四层表面"></a><br>
+      <sub>Cu(111) 四层催化表面</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/water-cage-pastel.png"><img src="docs/images/showcase/water-cage-pastel.png" width="100%" alt="水笼 粉彩球棍"></a><br>
+      <sub>水笼 · 粉彩球棍</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 二、内置引擎、毫秒级神经网络势与反应路径
+
+便携包自带 `GFN0/1/2-xTB` 与 `GFN-FF`，解压就能跑优化、构象搜索（组合采样、批量优化与归簇，单构象失败会记录跳过不拖停整批）和势能面探索（内坐标扫描、CI-NEB、FSM、双端 GSM、过渡态与 IRC）。
+
+需要更高精度或大体系提速时，v2.2.1 洁净包**零预装沉重权重**——在选型器里按体系点选下载共享运行库与对应神经网络势（SHA-256 校验），直接覆盖全周期表 **102 元素（H–No）** 与 **`AnySolv` / `Δ-ALPB`** 隐式溶剂。
+
+| 模型 | 覆盖体系与参考泛函 | 元素范围 | 电荷 / 自旋 | 热态实测 E/G（RTX 5080, 10→1200 原子） |
+| :--- | :--- | :--- | :---: | ---: |
+| **AIMNet2 通用 / NSE / rxn** | 有机分子、自由基与 CHNO 反应 · `(U)ωB97M-D3/def2-TZVPP` | 14 主族（rxn 限 CHNO） | `q` / `M` | **1.1 – 6.2 ms**（12 原子全解析频率 `0.14 s`） |
+| **OrbMol-v2** | 离子、非共价、聚合物与过渡金属/镧系配合物 · `ωB97M-V/def2-TZVPD` | 83 元素（H–Bi） | `q` / `M` | **7.0 – 66.4 ms**（与 `AnySolv` 同泛函） |
+| **PET-MAD-1.6 XS** | 固定晶胞与孤立分子跨界主力 · 全电子 `r²SCAN` | **102 元素（H–No）** | 固定训练态 | **4.2 – 19.6 ms**（4,096 原子约 `60 ms`） |
+| **ORB-v3 OMat / MACE-MH-1** | 无机体相、缺陷、干 MOF 与催化表面 · `PBE(+U)` / `RPBE` | 89 元素（H–Bi, Ac–Pu） | 固定训练态 | **5.7 – 196.0 ms**（默认匹配 D3，可按需关闭） |
+| **MACE-POLAR-1-M** | 分子晶体、周期水与极化凝聚相 · `ωB97M-V` 显式极化 | 83 元素（H–Bi） | **整胞 `q` / `M`** | **65.8 – 299.0 ms**（用户自导权重） |
+
+<sub>实测口径：Windows 11 + RTX 5080、常驻热态单帧能量与梯度（E/G）中位数；AIMNet2-rxn 在 1,200 原子大档约 409 ms，MACE-POLAR 在 1,200 原子显存峰值约 15.5 GiB。</sub>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-net-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-net-light.png">
+    <img src="docs/images/v221/v221-net-light.png" width="100%" alt="新版神经网络势选型器与元素周期表">
+  </picture>
+  <br><sub>新版神经网络势选型器：高亮元素周期表、泛函与训练集详情、RTX 5080 实测速度、引文及 GPU 按需配置一目了然</sub>
 </p>
 
 <p align="center">
-  <a href="docs/images/showcase/nacl-crystal.png"><img src="docs/images/showcase/nacl-crystal.png" width="23%" align="middle" alt="岩盐型 NaCl"></a>
-  <a href="docs/images/showcase/diamond-crystal.png"><img src="docs/images/showcase/diamond-crystal.png" width="23%" align="middle" alt="金刚石晶胞"></a>
-  <a href="docs/images/showcase/barium-titanate-crystal.png"><img src="docs/images/showcase/barium-titanate-crystal.png" width="23%" align="middle" alt="立方 BaTiO₃"></a>
-  <a href="docs/images/showcase/copper-111-crystal.png"><img src="docs/images/showcase/copper-111-crystal.png" width="23%" align="middle" alt="Cu(111) 四层表面"></a>
-  <br>岩盐型 NaCl · 金刚石晶胞 · 立方 BaTiO₃ · Cu(111) 四层表面
+  <a href="docs/images/showcase/workbench-irc.gif">
+    <img src="docs/images/showcase/workbench-irc.gif" width="100%" alt="IRC 反应路径切帧实录">
+  </a><br>
+  <sub>IRC 反应路径逐帧播放、键连同步与能量曲线联动</sub>
+</p>
+
+---
+
+## 三、波函数、`.cub` 九卡格点与发表级绘图
+
+把体数据后处理和论文出图收在一处，少写胶水脚本，也少在多个软件里来回导表：
+
+- **生成与运算**：直连 Multiwfn **50+ 实空间函数**（ρ、∇²ρ、ELF、LOL、ESP、ALIE、RDG/NCI、IRI、IGMH、轨道加权 Fukui、STM、ICSS、ETS-NOCV 等），支持多 `.cub` 自定义表达式运算（差分密度 Δρ）与刚体几何对齐；
+- **切片、剖面与积分**：**2D 平面切片**（填色图 + 可调等高线 + PNG / 矢量 SVG / CSV / TSV 导出）、**1D 直线剖面**、**2D 厚度投影**、**晶胞平均与电荷位移积分**；
+- **三维表面与光谱**：**单场等值面**与**双场着色**（ESP / ALIE / sign(λ₂)ρ），以及红外、拉曼、紫外吸收光谱与主峰副图所见即编辑。
+
+<p align="center">
+  <img src="docs/images/v221/v221-cube-slice-demo.gif" width="100%" alt="香豆素 HOMO 2D 平面切片穿节面相位翻转实录">
+  <br><sub>拖动香豆素 HOMO 切片法向偏移穿过分子节面，2D 填色等高线实时发生正负瓣相位翻转，悬停直读格点数值</sub>
 </p>
 
 <p align="center">
-  <a href="docs/images/showcase/nacl-space.png"><img src="docs/images/showcase/nacl-space.png" width="23%" align="middle" alt="NaCl · 空间填充"></a>
-  <a href="docs/images/showcase/barium-titanate-pearl.png"><img src="docs/images/showcase/barium-titanate-pearl.png" width="23%" align="middle" alt="BaTiO₃ · 铜棕珠光"></a>
-  <a href="docs/images/showcase/barium-titanate-space.png"><img src="docs/images/showcase/barium-titanate-space.png" width="23%" align="middle" alt="BaTiO₃ · 空间填充"></a>
-  <a href="docs/images/showcase/copper-111-space.png"><img src="docs/images/showcase/copper-111-space.png" width="23%" align="middle" alt="Cu(111) · 空间填充"></a>
-  <br>NaCl · 空间填充 · BaTiO₃ · 铜棕珠光 · BaTiO₃ · 空间填充 · Cu(111) · 空间填充
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-cube-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-cube-light.png">
+    <img src="docs/images/v221/v221-cube-light.png" width="100%" alt="CUBE 九卡格点工作台昼夜界面">
+  </picture>
 </p>
 
-## 数据图
+### 波函数、2D 切片、弱相互作用与光谱成图精选
 
-### 光谱图集
+<table>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="docs/images/v221/v221-cube-coumarin-homo-2d.png"><img src="docs/images/v221/v221-cube-coumarin-homo-2d.png" width="100%" alt="香豆素 HOMO 2D 等高线切片"></a><br>
+      <sub>香豆素 HOMO · 2D 填色等高线切片</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/v221/v221-cube-uracil-viridis-2d.png"><img src="docs/images/v221/v221-cube-uracil-viridis-2d.png" width="100%" alt="激发态电子密度青绿渐变等高线"></a><br>
+      <sub>激发态电子密度 · 2D 青绿渐变等高线</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/dopamine-esp-arial.png"><img src="docs/images/showcase/dopamine-esp-arial.png" width="100%" alt="分子表面静电势 ESP"></a><br>
+      <sub>多巴胺分子表面静电势（ESP）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/dopamine-homo.png"><img src="docs/images/showcase/dopamine-homo.png" width="100%" alt="多巴胺 HOMO"></a><br>
+      <sub>多巴胺 HOMO 轨道</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/benzene-stack-iri-arial.png"><img src="docs/images/showcase/benzene-stack-iri-arial.png" width="100%" alt="苯二聚体 IRI"></a><br>
+      <sub>苯二聚体 IRI 弱相互作用</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/water-cage-hirshfeld-arial.png"><img src="docs/images/showcase/water-cage-hirshfeld-arial.png" width="100%" alt="水笼 Hirshfeld 表面"></a><br>
+      <sub>水笼 Hirshfeld 表面（dₙₒᵣₘ 着色）</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="docs/images/spectra/s03.png"><img src="docs/images/spectra/s03.png" width="100%" alt="紫外吸收与主峰副图"></a><br>
+      <sub>紫外吸收与主峰副图</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/spectra/s10.png"><img src="docs/images/spectra/s10.png" width="100%" alt="红外与指纹区副图"></a><br>
+      <sub>红外与指纹区副图</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="docs/images/showcase/water-cage-fingerprint.png"><img src="docs/images/showcase/water-cage-fingerprint.png" width="100%" alt="水笼指纹图"></a><br>
+      <sub>水笼 Hirshfeld 指纹图</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>展开更多外观预设、晶体与完整光谱图集（24 张）</strong></summary>
+<br>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-es-default.png"><img src="docs/images/showcase/dopamine-es-default.png" width="100%" alt="多巴胺 ES 内置"></a><br><sub>多巴胺 · ES 内置</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-lumo.png"><img src="docs/images/showcase/dopamine-lumo.png" width="100%" alt="多巴胺 LUMO"></a><br><sub>多巴胺 LUMO</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-density.png"><img src="docs/images/showcase/dopamine-density.png" width="100%" alt="多巴胺电子密度"></a><br><sub>多巴胺电子密度</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/caffeine-pearl.png"><img src="docs/images/showcase/caffeine-pearl.png" width="100%" alt="咖啡因 铜棕珠光"></a><br><sub>咖啡因 · 铜棕珠光</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/images/showcase/benzene-stack-igmh-arial.png"><img src="docs/images/showcase/benzene-stack-igmh-arial.png" width="100%" alt="苯二聚体 IGMH"></a><br><sub>苯二聚体 IGMH</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-homo-vesta.png"><img src="docs/images/showcase/dopamine-homo-vesta.png" width="100%" alt="VESTA 风格 HOMO"></a><br><sub>VESTA 风格 HOMO</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-lumo-vesta.png"><img src="docs/images/showcase/dopamine-lumo-vesta.png" width="100%" alt="VESTA 风格 LUMO"></a><br><sub>VESTA 风格 LUMO</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-density-vesta.png"><img src="docs/images/showcase/dopamine-density-vesta.png" width="100%" alt="VESTA 风格密度"></a><br><sub>VESTA 风格电子密度</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/images/showcase/diamond-vmd.png"><img src="docs/images/showcase/diamond-vmd.png" width="100%" alt="金刚石 VMD"></a><br><sub>金刚石 · VMD 青碳</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/nacl-crystal.png"><img src="docs/images/showcase/nacl-crystal.png" width="100%" alt="岩盐型 NaCl"></a><br><sub>岩盐型 NaCl</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/diamond-crystal.png"><img src="docs/images/showcase/diamond-crystal.png" width="100%" alt="金刚石晶胞"></a><br><sub>金刚石晶胞</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/nacl-space.png"><img src="docs/images/showcase/nacl-space.png" width="100%" alt="NaCl 空间填充"></a><br><sub>NaCl · 空间填充</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/images/showcase/barium-titanate-pearl.png"><img src="docs/images/showcase/barium-titanate-pearl.png" width="100%" alt="BaTiO3 铜棕珠光"></a><br><sub>BaTiO₃ · 铜棕珠光</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/barium-titanate-space.png"><img src="docs/images/showcase/barium-titanate-space.png" width="100%" alt="BaTiO3 空间填充"></a><br><sub>BaTiO₃ · 空间填充</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/copper-111-space.png"><img src="docs/images/showcase/copper-111-space.png" width="100%" alt="Cu(111) 空间填充"></a><br><sub>Cu(111) · 空间填充</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/workbench-periodic.png"><img src="docs/images/showcase/workbench-periodic.png" width="100%" alt="周期晶体界面"></a><br><sub>周期晶体编辑界面</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/images/spectra/s16.png"><img src="docs/images/spectra/s16.png" width="100%" alt="拉曼 Stokes 副图"></a><br><sub>拉曼 Stokes 与主峰副图</sub></td>
+    <td align="center" width="25%"><a href="docs/images/spectra/s20.png"><img src="docs/images/spectra/s20.png" width="100%" alt="水的 O-H 伸缩区"></a><br><sub>水的 O–H 伸缩区</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-orbital-levels.png"><img src="docs/images/showcase/dopamine-orbital-levels.png" width="100%" alt="多巴胺轨道能级"></a><br><sub>多巴胺分子轨道能级</sub></td>
+    <td align="center" width="25%"><a href="docs/images/spectra/s06.png"><img src="docs/images/spectra/s06.png" width="100%" alt="ORCA 振子强度"></a><br><sub>ORCA 振子强度</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="docs/images/spectra/s13.png"><img src="docs/images/spectra/s13.png" width="100%" alt="红外积分强度"></a><br><sub>红外积分强度</sub></td>
+    <td align="center" width="25%"><a href="docs/images/spectra/s17.png"><img src="docs/images/spectra/s17.png" width="100%" alt="拉曼活性"></a><br><sub>拉曼活性</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/benzene-stack-iri-scatter.png"><img src="docs/images/showcase/benzene-stack-iri-scatter.png" width="100%" alt="IRI 散点"></a><br><sub>IRI 散点图</sub></td>
+    <td align="center" width="25%"><a href="docs/images/showcase/dopamine-optimization-hollow.png"><img src="docs/images/showcase/dopamine-optimization-hollow.png" width="100%" alt="优化收敛曲线"></a><br><sub>多巴胺优化收敛曲线</sub></td>
+  </tr>
+</table>
+
+</details>
+
+---
+
+## 四、内置 AI 助手、MCP / Skill 与现代仪器界面
+
+- **内置 AI 助手**：支持接入多家主流模型服务商，与手动操作共用同一套科学状态、参数设置与撤销栈——用自然语言就能直接驱动建模、结构优化、构象搜索、找过渡态与 IRC 端点、算波函数和画表面静电势。
+- **原生 MCP（120+ 工具）与独立 Skill**：开放完整 MCP 工具接口，并随便携包附带可单独安装的 **Ester Studio Skill**，让 Claude Code、Codex、Antigravity 等外部 AI Agent 装上即可按科学规范自动接管建模、计算与出图。
+- **8 套昼夜双模皮肤 + 7 套克制动效 + 跨栏光纤**：出厂默认「苹果通透」，附带「宋瓷玉釉」「清透薄荷」「青岚科技」「晴空冰川」「温润 Bento」「极光薄纱」「精密工程」与三阶哑光暗黑 **Dark Studio**；动效默认「克制」档久看不晃眼，写 Gaussian / ORCA 输入时悬停参数卡会射出跨栏光纤直指对应关键词行。
 
 <p align="center">
-  <a href="docs/images/spectra/s03.png"><img src="docs/images/spectra/s03.png" width="23%" align="middle" alt="紫外吸收与主峰副图"></a>
-  <a href="docs/images/spectra/s10.png"><img src="docs/images/spectra/s10.png" width="23%" align="middle" alt="红外与指纹区副图"></a>
-  <a href="docs/images/spectra/s16.png"><img src="docs/images/spectra/s16.png" width="23%" align="middle" alt="拉曼 Stokes 与主峰副图"></a>
-  <a href="docs/images/spectra/s20.png"><img src="docs/images/spectra/s20.png" width="23%" align="middle" alt="水的 O–H 伸缩区"></a>
-  <br>紫外吸收与主峰副图 · 红外与指纹区副图 · 拉曼 Stokes 与主峰副图 · 水的 O–H 伸缩区
+  <img src="docs/images/v221/v221-motion-fiber-demo.gif" width="100%" alt="昼夜换肤、液态滑块与输入页跨栏光纤联动实录">
+  <br><sub>昼夜一键换肤 · 液态滑块弹性飞移 · 输入参数卡与右侧代码的跨栏光纤实时联动</sub>
 </p>
 
-### 能级与强度
-
-<p align="center">
-  <a href="docs/images/showcase/dopamine-orbital-levels.png"><img src="docs/images/showcase/dopamine-orbital-levels.png" width="23%" align="middle" alt="多巴胺分子轨道能级"></a>
-  <a href="docs/images/spectra/s06.png"><img src="docs/images/spectra/s06.png" width="23%" align="middle" alt="ORCA 振子强度"></a>
-  <a href="docs/images/spectra/s13.png"><img src="docs/images/spectra/s13.png" width="23%" align="middle" alt="红外积分强度"></a>
-  <a href="docs/images/spectra/s17.png"><img src="docs/images/spectra/s17.png" width="23%" align="middle" alt="拉曼活性"></a>
-  <br>多巴胺分子轨道能级 · ORCA 振子强度 · 红外积分强度 · 拉曼活性
-</p>
-
-### 散点、指纹与优化曲线
-
-<p align="center">
-  <a href="docs/images/showcase/benzene-stack-iri-scatter.png"><img src="docs/images/showcase/benzene-stack-iri-scatter.png" width="23%" align="middle" alt="IRI 散点"></a>
-  <a href="docs/images/showcase/benzene-stack-igmh-scatter.png"><img src="docs/images/showcase/benzene-stack-igmh-scatter.png" width="23%" align="middle" alt="IGMH 散点"></a>
-  <a href="docs/images/showcase/water-cage-fingerprint.png"><img src="docs/images/showcase/water-cage-fingerprint.png" width="23%" align="middle" alt="水笼指纹图"></a>
-  <a href="docs/images/showcase/dopamine-optimization-hollow.png"><img src="docs/images/showcase/dopamine-optimization-hollow.png" width="23%" align="middle" alt="多巴胺优化收敛"></a>
-  <br>IRI 散点 · IGMH 散点 · 水笼指纹图 · 多巴胺优化收敛
-</p>
+---
 
 ## 下载与使用
 
-完整解压 Windows x64 便携包，运行 **Ester-Studio.exe**。首次启动请阅读许可并确认计算资源。2.1.4 随包提供 GFN0/1/2-xTB 与 GFN-FF 运行环境。部分波函数分析按需配置 Multiwfn，运行 Gaussian 或 ORCA 作业时使用各自的外部程序。
+下载 [Windows x64 便携版（v2.2.1）](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-Windows-x64.zip) 后完整解压，双击 **`Ester-Studio.exe`** 即可启动，免安装、免配 Python，也不依赖 WSL。
 
-### 项目兼容、外部程序和源码附件
+| 类别 | 包含与配置方式 | 说明 |
+| :--- | :--- | :--- |
+| **随包内置** | `GFN0/1/2-xTB`、`GFN-FF` | 解压即算结构预优化、指尖形变、构象、波函数与基础势能面 |
+| **按需一键装** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | 在选型器或「全局设置 → 工具与文件」按需下载共享运行库与权重（SHA-256 校验） |
+| **外部程序** | `Multiwfn`、`Gaussian`、`ORCA`、`g-xTB`、用户自导 MACE | 在设置里指定本机路径即可；`g-xTB` 请从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取 |
 
-- 2.1.4 可以载入 2.x 的旧 `.es`，保存采用当前格式。已有神经网络势计算结果可以查看和导出，保留方法、能量、轨迹和来源。新计算可使用本版提供的计算级别。
-- g-xTB 从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取，在 Settings 中选择和检测可执行文件。
-- 本仓库提供软件介绍、展示资料和发行入口。完整产品源码发布在独立的 `Ester-Studio-v2.1.4-source-code.zip`。自动生成的 Source code 附件对应此介绍仓库。
-- [历史版本](https://github.com/Ahey1/Ester-Studio/releases) · [教程与视频](https://space.bilibili.com/3493133310495553) · [问题与建议](https://github.com/Ahey1/Ester-Studio/issues)
+- **项目兼容与自动更新**：完整兼容 2.x 旧版 `.es` 项目；内置带签名校验的便携自动更新。
+- **完整源码**：本仓库为介绍与发行门户，完整产品源码发布在独立附件 [`Ester-Studio-v2.2.1-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-source-code.zip)。
+
+[所有历史版本](https://github.com/Ahey1/Ester-Studio/releases) · [B 站教程与实录](https://space.bilibili.com/3493133310495553) · [问题反馈与建议](https://github.com/Ahey1/Ester-Studio/issues)
+
+---
 
 ## 引用与许可
 
-请同时引用研究中实际使用的方法、程序和数据来源。可以通过软件右上角「导出文献」核对条目。2.1.4 的非商业用途免费，商业用途须事先取得作者书面许可。完整条款见 [LICENSE.txt](LICENSE.txt)，第三方组件适用各自的许可。
+发表论文时请写明实际使用的 Ester Studio 版本及所用于的步骤，并同时引用研究中使用的量化方法、神经网络势模型、外部程序与数据来源（软件右上角「导出文献」可一键核对与补录条目）。
 
-作者 **Zixuan Zhang** · 许可事务 **ddwz@sciyue.cn**
+> Zhang, Z. *Ester Studio*, version 2.2.1 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1
 
-## 绘图方法与参考文献
+```bibtex
+@software{zhang2026esterstudio,
+  author  = {Zhang, Zixuan},
+  title   = {Ester Studio},
+  version = {2.2.1},
+  year    = {2026},
+  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1}
+}
+```
 
-- **电子结构与等值面。** 多巴胺用 GFN2-xTB 优化并计算波函数，使用 Multiwfn 生成轨道、静电势和总电子密度格点。能级图使用同一次波函数计算的轨道能量与占据数。轨道等值为 ±0.030 bohr⁻³ᐟ²，密度图和静电势图的表面取 ρ = 0.001 e/bohr³。[GFN2-xTB](https://doi.org/10.1021/acs.jctc.8b01176) · [Multiwfn](https://doi.org/10.1002/jcc.22885)
-- **相互作用与分子表面。** 苯二聚体从 S66 的错位平行构型起步，使用 GFN2-xTB 优化，并绘制 IRI 与 IGMH。水笼以中央水分子的 Hirshfeld 权重 0.5 取面，按 dₙₒᵣₘ 着色，指纹图使用近邻核距离 dᵢ 和 dₑ。[S66](https://doi.org/10.1021/ct2002946) · [IRI](https://doi.org/10.1002/cmtd.202100007) · [IGMH](https://doi.org/10.1002/jcc.26812) · [Hirshfeld 表面](https://doi.org/10.1039/B818330A) · [指纹图](https://doi.org/10.1039/B203191B)
-- **光谱。** 数据图根据 Gaussian 和 ORCA 的计算结果绘制。二乙烯基苯例使用 cclib 公共测试数据。紫外吸收用高斯展宽，半高全宽为 0.24 eV。红外和拉曼用洛伦兹展宽，半高全宽为 20 cm⁻¹。拉曼 Stokes 谱按 532 nm 和 298.15 K 计算并归一化。柱图展示原始振子强度、红外积分强度或拉曼活性。[Gaussian](https://gaussian.com/) · [ORCA](https://doi.org/10.1002/wcms.81) · [cclib](https://doi.org/10.1002/jcc.20823)
-- **结构与外观。** 分子和晶体图由 Ester Studio 渲染，部分外观参考 VMD 和 VESTA。小分子起始构象和晶体示例使用 PubChem 与 COD 数据，Trp-cage 取自 PDB 1L2Y。[PubChem](https://pubchem.ncbi.nlm.nih.gov/) · [COD](https://www.crystallography.net/cod/) · [PDB 1L2Y](https://www.rcsb.org/structure/1L2Y) · [VMD](https://doi.org/10.1016/0263-7855(96)00018-5) · [VESTA 3](https://doi.org/10.1107/S0021889811038970)
+Ester Studio 2.2.1 **非商业用途免费、源码公开**，商业用途须事先取得作者书面许可。条款见 [LICENSE.txt](LICENSE.txt)，第三方组件与模型权重沿用各自许可。
+
+作者 **Zixuan Zhang** · 许可事务 `ddwz@sciyue.cn`
+
+<details>
+<summary><strong>展开本页示例图的计算参数与神经网络势参考文献</strong></summary>
+<br>
+
+- **电子结构与格点**：多巴胺用 GFN2-xTB 优化并计算波函数，使用 Multiwfn 生成轨道、静电势与总电子密度格点；轨道等值 ±0.030 bohr⁻³ᐟ²，密度与静电势表面 ρ = 0.001 e/bohr³。CUBE 2D 切片图分别取自香豆素 HOMO 波函数与尿嘧啶激发态电子密度格点。[GFN2-xTB](https://doi.org/10.1021/acs.jctc.8b01176) · [Multiwfn](https://doi.org/10.1002/jcc.22885)
+- **神经网络势**：AIMNet2（[Chem. Sci. 2025](https://doi.org/10.1039/D4SC08572H) · [Angew. Chem. 2026](https://doi.org/10.1002/anie.202516763) · [Sci. Adv. 2026](https://doi.org/10.1126/sciadv.aea1557)）；OrbMol-v2 / ORB-v3（[arXiv:2504.06231](https://arxiv.org/abs/2504.06231)）；PET-MAD-1.6（[arXiv:2603.02089](https://arxiv.org/abs/2603.02089)）；MACE-MH-1（[arXiv:2510.25380](https://arxiv.org/abs/2510.25380)）；MACE-POLAR-1-M（[arXiv:2602.19411](https://arxiv.org/abs/2602.19411)）。
+- **相互作用与分子表面**：苯二聚体取自 S66 并经 GFN2-xTB 优化绘制 IRI / IGMH；水笼取 Hirshfeld 权重 0.5 按 dₙₒᵣₘ 着色。[S66](https://doi.org/10.1021/ct2002946) · [IRI](https://doi.org/10.1002/cmtd.202100007) · [IGMH](https://doi.org/10.1002/jcc.26812) · [Hirshfeld](https://doi.org/10.1039/B818330A) · [指纹图](https://doi.org/10.1039/B203191B)
+- **光谱与结构来源**：Gaussian 与 ORCA 实算结果（二乙烯基苯采用 cclib 公共测试数据）；UV-Vis 高斯展宽 0.24 eV，IR/Raman 洛伦兹展宽 20 cm⁻¹，Raman Stokes 532 nm / 298.15 K。晶体与小分子来源 [PubChem](https://pubchem.ncbi.nlm.nih.gov/)、[COD](https://www.crystallography.net/cod/)、[PDB 1L2Y](https://www.rcsb.org/structure/1L2Y)，外观参考 [VMD](https://doi.org/10.1016/0263-7855(96)00018-5) 与 [VESTA 3](https://doi.org/10.1107/S0021889811038970)。
+
+</details>
