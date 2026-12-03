@@ -108,8 +108,8 @@ For DFT-level surrogate accuracy at desktop speed, the v2.2.1 archive ships with
 | :--- | :--- | :--- | :---: | ---: |
 | **AIMNet2 General / NSE / rxn** | Organics, radicals &amp; CHNO reactions · `(U)ωB97M-D3/def2-TZVPP` | 14 main-group (CHNO for rxn) | `q` / `M` | **1.1 – 6.2 ms** (12-atom analytic Hessian `0.14 s`) |
 | **OrbMol-v2** | Ions, non-covalent complexes, polymers, TM/Ln · `ωB97M-V/def2-TZVPD` | 83 elements (H–Bi) | `q` / `M` | **7.0 – 66.4 ms** (native functional match for `AnySolv`) |
-| **PET-MAD-1.6 XS** | Fixed periodic cells &amp; isolated structures · all-electron `r²SCAN` | **102 elements (H–No)** | Fixed | **4.2 – 19.6 ms** (`~60 ms` at 4,096 atoms) |
-| **ORB-v3 OMat / MACE-MH-1** | Inorganic bulk, defects, dry MOFs, catalytic slabs · `PBE(+U)` / `RPBE` | 89 elements (H–Bi, Ac–Pu) | Fixed | **5.7 – 196.0 ms** (matched D3 on by default) |
+| **PET-MAD-1.6 XS** | Fixed periodic cells &amp; isolated structures · all-electron `r²SCAN` (default D3(BJ)) | **102 elements (H–No)** | Fixed | **4.2 – 19.6 ms** (`~60 ms` at 4,096 atoms) |
+| **ORB-v3 OMat / MACE-MH-1** | Inorganic bulk, defects, dry MOFs, catalytic slabs · `PBE(+U)` / `RPBE` | 89 elements (H–Bi, Ac–Pu) | Fixed | **5.7 – 196.0 ms** (default matched D3, toggleable) |
 | **MACE-POLAR-1-M** | Molecular crystals, periodic water, polarized phases · `ωB97M-V` | 83 elements (H–Bi) | **Cell `q` / `M`** | **65.8 – 299.0 ms** (user-imported weights) |
 
 <sub>Measured on Windows 11 + RTX 5080 (warm resident broker median E/G latency). AIMNet2-rxn reaches ~409 ms at 1,200 atoms; MACE-POLAR peaks near 15.5 GiB VRAM at 1,200 atoms.</sub>
@@ -267,8 +267,8 @@ Extract the [Windows x64 portable archive (v2.2.1)](https://github.com/Ahey1/Est
 | Tier | Programs &amp; Models | Notes |
 | :--- | :--- | :--- |
 | **Bundled** | `GFN0/1/2-xTB`, `GFN-FF` | Ready out of the box for pre-opt, fingertip mode, conformers, wavefunctions, and PES |
-| **On-Demand** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | Download shared runtime &amp; weights from the picker or **Settings → Tools &amp; Files** (SHA-256 verified) |
-| **External** | `Multiwfn`, `Gaussian`, `ORCA`, `g-xTB`, user MACE weights | Point Settings to local binaries or weights; download `g-xTB` from [official releases](https://github.com/grimme-lab/g-xtb/releases) |
+| **On-Demand** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE-MH-1` / `AnySolv` | Download shared runtime &amp; weights from the picker or **Settings → Tools &amp; Files** (SHA-256 verified) |
+| **External** | `Multiwfn`, `Gaussian`, `ORCA`, `g-xTB`, user `MACE-POLAR` weights | Point Settings to local binaries or imported weights; get `g-xTB` from [official releases](https://github.com/grimme-lab/g-xtb/releases) |
 
 - **Compatibility &amp; Updates**: Opens existing 2.x `.es` projects and includes signed portable updates.
 - **Full Source Code**: Download the complete source snapshot from [`Ester-Studio-v2.2.1-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-source-code.zip).

@@ -108,7 +108,7 @@
 | :--- | :--- | :--- | :---: | ---: |
 | **AIMNet2 通用 / NSE / rxn** | 有机分子、自由基与 CHNO 反应 · `(U)ωB97M-D3/def2-TZVPP` | 14 主族（rxn 限 CHNO） | `q` / `M` | **1.1 – 6.2 ms**（12 原子全解析频率 `0.14 s`） |
 | **OrbMol-v2** | 离子、非共价、聚合物与过渡金属/镧系配合物 · `ωB97M-V/def2-TZVPD` | 83 元素（H–Bi） | `q` / `M` | **7.0 – 66.4 ms**（与 `AnySolv` 同泛函） |
-| **PET-MAD-1.6 XS** | 固定晶胞与孤立分子跨界主力 · 全电子 `r²SCAN` | **102 元素（H–No）** | 固定训练态 | **4.2 – 19.6 ms**（4,096 原子约 `60 ms`） |
+| **PET-MAD-1.6 XS** | 固定晶胞与孤立分子跨界主力 · 全电子 `r²SCAN`（默认匹配 D3(BJ)） | **102 元素（H–No）** | 固定训练态 | **4.2 – 19.6 ms**（4,096 原子约 `60 ms`） |
 | **ORB-v3 OMat / MACE-MH-1** | 无机体相、缺陷、干 MOF 与催化表面 · `PBE(+U)` / `RPBE` | 89 元素（H–Bi, Ac–Pu） | 固定训练态 | **5.7 – 196.0 ms**（默认匹配 D3，可按需关闭） |
 | **MACE-POLAR-1-M** | 分子晶体、周期水与极化凝聚相 · `ωB97M-V` 显式极化 | 83 元素（H–Bi） | **整胞 `q` / `M`** | **65.8 – 299.0 ms**（用户自导权重） |
 
@@ -267,8 +267,8 @@
 | 类别 | 包含与配置方式 | 说明 |
 | :--- | :--- | :--- |
 | **随包内置** | `GFN0/1/2-xTB`、`GFN-FF` | 解压即算结构预优化、指尖形变、构象、波函数与基础势能面 |
-| **按需一键装** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | 在选型器或「全局设置 → 工具与文件」按需下载共享运行库与权重（SHA-256 校验） |
-| **外部程序** | `Multiwfn`、`Gaussian`、`ORCA`、`g-xTB`、用户自导 MACE | 在设置里指定本机路径即可；`g-xTB` 请从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取 |
+| **按需一键装** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE-MH-1` / `AnySolv` | 在选型器或「全局设置 → 工具与文件」按需下载共享运行库与权重（SHA-256 校验） |
+| **外部程序** | `Multiwfn`、`Gaussian`、`ORCA`、`g-xTB`、用户自导 `MACE-POLAR` | 在设置里指定本机路径或导入本地权重；`g-xTB` 请从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取 |
 
 - **项目兼容与自动更新**：完整兼容 2.x 旧版 `.es` 项目；内置带签名校验的便携自动更新。
 - **完整源码**：本仓库为介绍与发行门户，完整产品源码发布在独立附件 [`Ester-Studio-v2.2.1-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-source-code.zip)。
