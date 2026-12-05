@@ -264,7 +264,7 @@ Keep volumetric post-processing and figure polishing in one place instead of cha
 
 Run the [Windows x64 installer (v2.2.3)](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-Setup.exe) for a one-click setup with **no admin rights**, Python setup, or WSL required.
 
-> **Upgrading from v2.2.1**: Pick a **fresh folder** in `Ester-Studio-v2.2.3-Setup.exe` (do not overwrite your `2.2.1` folder), then check **"Import data and environments from an existing Ester Studio directory"** on Step 2 and point to your `2.2.1` directory. Installed ML runtimes, weights, settings, and MCP credentials migrate via same-drive hard links with zero extra disk usage while keeping `2.2.1` intact.
+> **Upgrading from v2.2.1 or earlier**: Download and run **`Ester-Studio-v2.2.3-Setup.exe`** above (**do not download `update.zip`**, which only applies once you are on the `2.2.3+` installer layout). Pick a **fresh folder** (do not overwrite your `2.2.1` folder), then check **"Import data and environments from an existing Ester Studio directory"** on Step 2 and point to your `2.2.1` directory. Installed ML runtimes, weights, settings, and MCP credentials migrate via same-drive hard links with zero extra disk usage while keeping `2.2.1` intact. Future `2.2.4+` releases will then update in-app automatically.
 
 | Tier | Programs &amp; Models | Notes |
 | :--- | :--- | :--- |
@@ -272,7 +272,7 @@ Run the [Windows x64 installer (v2.2.3)](https://github.com/Ahey1/Ester-Studio/r
 | **On-Demand** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | Download shared runtime &amp; weights from the picker or **Settings → Tools &amp; Files** (SHA-256 verified, domestic mirror racing, ~2.7 GB cache cleanup after activation; `ORB-v3` and `AIMNet2` also support local import) |
 | **User-Imported Weights &amp; External Tools** | `MACE-MH-1`, `MACE-POLAR-1-M`, `Multiwfn`, `Gaussian`, `ORCA`, `g-xTB` | `MACE-MH-1` and `MACE-POLAR-1-M` use the academic ASL license and are neither bundled nor hosted; download official weights from the upstream links in the model card (GitHub &amp; `hf-mirror` provided for `MACE-MH-1`) and verify/import locally. Point Settings to local binaries; get `g-xTB` from [official releases](https://github.com/grimme-lab/g-xtb/releases) |
 
-- **Lightweight Updates &amp; Compatibility**: Opens existing 2.x `.es` projects. Built-in Ed25519-verified updates fetch only changed layers by byte range with resume support (~0.3 s switch on restart), or pick [`Ester-Studio-v2.2.3-update.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-update.zip) offline under **Settings → Auto Update → Local Update Package**.
+- **Future Lightweight Updates &amp; Compatibility**: Opens existing 2.x `.es` projects. Once installed via `Setup.exe`, future `2.2.4+` upgrades use built-in Ed25519-verified updates that fetch only changed layers by byte range with resume support (~0.3 s switch on restart), or offline via each future release's `update.zip` under **Settings → Auto Update → Local Update Package**.
 - **Full Source Code**: Download the complete matching source archive from [`Ester-Studio-v2.2.3-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-source-code.zip).
 
 [All Releases](https://github.com/Ahey1/Ester-Studio/releases) · [Video Demos (Bilibili)](https://space.bilibili.com/3493133310495553) · [Issues &amp; Feedback](https://github.com/Ahey1/Ester-Studio/issues)
