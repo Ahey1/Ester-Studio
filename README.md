@@ -9,9 +9,9 @@
 2D/3D 与晶体建模 · 指尖实时物理操控 · 毫秒级神经网络势 · 构象与反应路径 · `.cub` 与波函数绘图 · 内置 AI 助手 / MCP / Skill
 
 <p>
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-Windows-x64.zip"><strong>下载 Windows 便携版 (v2.2.1)</strong></a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-Setup.exe"><strong>下载 Windows 安装程序 (v2.2.3)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1">更新说明与校验</a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.3">更新说明与校验</a>
   &nbsp;&middot;&nbsp;
   <a href="https://space.bilibili.com/3493133310495553">B 站演示视频</a>
   &nbsp;&middot;&nbsp;
@@ -20,7 +20,7 @@
   <a href="README_EN.md">English</a>
 </p>
 
-<p><sub>源码公开 · 非商业用途免费 · Windows x64 解压即用 · 内置 GFN0/1/2-xTB 与 GFN-FF · 本地按需 102 元素神经网络势</sub></p>
+<p><sub>源码公开 · 非商业用途免费 · Windows x64 免管理员一键安装 · 内置 GFN0/1/2-xTB 与 GFN-FF · 本地按需 102 元素神经网络势</sub></p>
 
 </div>
 
@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-hero-light.png">
-    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.1 昼夜自适应主工作台">
+    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.3 昼夜自适应主工作台">
   </picture>
 </p>
 
@@ -36,10 +36,10 @@
 | :--- | :--- |
 | **建模与量化输入** | 2D 手绘/离线识图转 3D、周期晶胞编辑，实时光纤联动生成 Gaussian / ORCA 输入文件 |
 | **指尖实时物理操控** | 鼠标揪住原子或基团做 40 ms 实时松弛，挂恒力（pN）、弹簧与软边界做拉伸压缩形变 |
-| **内置 xTB + 神经网络势** | 解压自带 `GFN0/1/2-xTB` 与 `GFN-FF`；按需下载 `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE`（102 元素，热态低至 1.1 ms）及 `AnySolv` 隐式溶剂 |
+| **内置 xTB + 神经网络势** | 安装即带 `GFN0/1/2-xTB` 与 `GFN-FF`；按需配置 `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE`（102 元素，热态低至 1.1 ms）及 `AnySolv` 隐式溶剂 |
 | **构象搜索与势能面** | 组合采样、批量优化与归簇（单构象失败不拖停）；支持内坐标扫描、CI-NEB、FSM、双端 GSM、过渡态与 IRC 轨迹联动 |
 | **波函数、`.cub` 与发表级出图** | 直连 Multiwfn 50+ 实空间函数，一站做 Δρ 运算、2D 等高线切片、1D 剖面、ESP / IRI / Hirshfeld、多套 3D 预设与光谱副图，自动导出规范参考文献 |
-| **内置 AI 助手、MCP 与 Skill** | 窗口内自然语言直接驱动建模、优化、找过渡态与出图；开放 120+ 工具 MCP 并随包附带可单独安装的 Ester Studio Skill，外部 Agent 装上即用 |
+| **内置 AI 助手、MCP 与 Skill** | 窗口内自然语言直接驱动建模、优化、找过渡态与出图；开放 120+ 工具 MCP 并随软件附带可单独安装的 Ester Studio Skill，外部 Agent 装上即用 |
 | **现代昼夜仪器界面** | 8 套昼夜双模皮肤（出厂「苹果通透」+ 三阶哑光 Dark Studio）与 7 套可调克制动效，数据全留在本地 `.es` 项目目录 |
 
 ---
@@ -48,7 +48,7 @@
 
 在三维视口里搭分子、改周期晶胞，或者画完二维结构、拍照识图直接出三维初猜，建完就能顺手生成 Gaussian / ORCA 输入文件，不用在建模器和文本编辑器之间反复倒坐标。
 
-需要调整复杂构型或做力学拉伸时，切进**指尖建模**：后台常驻 xTB 或毫秒级神经网络势，鼠标揪住原子、基团或内坐标（键长/键角/二面角）拖动，其余骨架按 **40 ms 实时交互预算**同步物理松弛，松手自动继续收敛；也能直接在视口里挂拉伸箭头（恒力 pN / 弹簧 eV/Å²）与平面/球形/圆柱软边界，拖动手柄或磁吸到原子跑步进优化与受控 MD。
+需要调整复杂构型或做力学拉伸时，切进**指尖建模**：后台常驻 xTB 或毫秒级神经网络势，按住 `Ctrl + 鼠标中键` 揪住原子、基团或内坐标（键长/键角/二面角）拖动，其余骨架按 **40 ms 实时交互预算**同步物理松弛，松手自动继续收敛；也能直接在视口里挂拉伸箭头（恒力 pN / 弹簧 eV/Å²）与平面/球形/圆柱软边界，拖动手柄或磁吸到原子跑进优化与受控 MD。
 
 <p align="center">
   <img src="docs/images/v221/v221-fingertip-demo.gif" width="100%" alt="指尖建模 3D 手柄拖拽与软边界磁吸实录">
@@ -100,16 +100,16 @@
 
 ## 二、内置引擎、毫秒级神经网络势与反应路径
 
-便携包自带 `GFN0/1/2-xTB` 与 `GFN-FF`，解压就能跑优化、构象搜索（组合采样、批量优化与归簇，单构象失败会记录跳过不拖停整批）和势能面探索（内坐标扫描、CI-NEB、FSM、双端 GSM、过渡态与 IRC）。
+安装即带 `GFN0/1/2-xTB` 与 `GFN-FF`，打开就能跑优化、构象搜索（组合采样、批量优化与归簇，单构象失败会记录跳过不拖停整批）和势能面探索（内坐标扫描、CI-NEB、FSM、双端 GSM、过渡态与 IRC）。
 
-需要更高精度或大体系提速时，v2.2.1 洁净包**零预装沉重权重**——在选型器里按体系点选下载共享运行库与对应神经网络势（SHA-256 校验），直接覆盖全周期表 **102 元素（H–No）** 与 **`AnySolv` / `Δ-ALPB`** 隐式溶剂。
+需要更高精度或大体系提速时，洁净安装包**零预装沉重权重**——在选型器里按体系配置共享运行库与对应神经网络势（支持国内镜像竞速与 SHA-256 校验），直接覆盖全周期表 **102 元素（H–No）** 与 **`AnySolv` / `Δ-ALPB`** 隐式溶剂。
 
 | 模型 | 覆盖体系与参考泛函 | 元素范围 | 电荷 / 自旋 | 热态实测 E/G（RTX 5080, 10→1200 原子） |
 | :--- | :--- | :--- | :---: | ---: |
 | **AIMNet2 通用 / NSE / rxn** | 有机分子、自由基与 CHNO 反应 · `(U)ωB97M-D3/def2-TZVPP` | 14 主族（rxn 限 CHNO） | `q` / `M` | **1.1 – 6.2 ms**（12 原子全解析频率 `0.14 s`） |
 | **OrbMol-v2** | 离子、非共价、聚合物与过渡金属/镧系配合物 · `ωB97M-V/def2-TZVPD` | 83 元素（H–Bi） | `q` / `M` | **7.0 – 66.4 ms**（与 `AnySolv` 同泛函） |
 | **PET-MAD-1.6 XS** | 固定晶胞与孤立分子跨界主力 · 全电子 `r²SCAN`（默认匹配 D3(BJ)） | **102 元素（H–No）** | 固定训练态 | **4.2 – 19.6 ms**（4,096 原子约 `60 ms`） |
-| **ORB-v3 OMat / MACE-MH-1** | 无机体相、缺陷、干 MOF 与催化表面 · `PBE(+U)` / `RPBE` | 89 元素（H–Bi, Ac–Pu） | 固定训练态 | **5.7 – 196.0 ms**（默认匹配 D3，可按需关闭） |
+| **ORB-v3 OMat / MACE-MH-1** | 无机体相、缺陷、干 MOF 与催化表面 · `PBE(+U)` / `RPBE` | 89 元素（H–Bi, Ac–Pu） | 固定训练态 | **5.7 – 196.0 ms**（默认匹配 D3；MACE 本地导入） |
 | **MACE-POLAR-1-M** | 分子晶体、周期水与极化凝聚相 · `ωB97M-V` 显式极化 | 83 元素（H–Bi） | **整胞 `q` / `M`** | **65.8 – 299.0 ms**（用户自导权重） |
 
 <sub>实测口径：Windows 11 + RTX 5080、常驻热态单帧能量与梯度（E/G）中位数；AIMNet2-rxn 在 1,200 原子大档约 409 ms，MACE-POLAR 在 1,200 原子显存峰值约 15.5 GiB。</sub>
@@ -250,7 +250,7 @@
 ## 四、内置 AI 助手、MCP / Skill 与现代仪器界面
 
 - **内置 AI 助手**：支持接入多家主流模型服务商，与手动操作共用同一套科学状态、参数设置与撤销栈——用自然语言就能直接驱动建模、结构优化、构象搜索、找过渡态与 IRC 端点、算波函数和画表面静电势。
-- **原生 MCP（120+ 工具）与独立 Skill**：开放完整 MCP 工具接口，并随便携包附带可单独安装的 **Ester Studio Skill**，让 Claude Code、Codex、Antigravity 等外部 AI Agent 装上即可按科学规范自动接管建模、计算与出图。
+- **原生 MCP（120+ 工具）与独立 Skill**：开放完整 MCP 工具接口，并随软件附带可单独安装的 **Ester Studio Skill**（面板支持查看版本与一键复制同步提示词），让 Claude Code、Codex、Antigravity 等外部 AI Agent 装上即可按科学规范自动接管建模、计算与出图。
 - **8 套昼夜双模皮肤 + 7 套克制动效 + 跨栏光纤**：出厂默认「苹果通透」，附带「宋瓷玉釉」「清透薄荷」「青岚科技」「晴空冰川」「温润 Bento」「极光薄纱」「精密工程」与三阶哑光暗黑 **Dark Studio**；动效默认「克制」档久看不晃眼，写 Gaussian / ORCA 输入时悬停参数卡会射出跨栏光纤直指对应关键词行。
 
 <p align="center">
@@ -262,16 +262,18 @@
 
 ## 下载与使用
 
-下载 [Windows x64 便携版（v2.2.1）](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-Windows-x64.zip) 后完整解压，双击 **`Ester-Studio.exe`** 即可启动，免安装、免配 Python，也不依赖 WSL。
+下载 [Windows x64 安装程序（v2.2.3）](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-Setup.exe) 运行即可一键完成安装，**免管理员权限**、免配 Python，也不依赖 WSL。
+
+> **从 v2.2.1 升级**：运行 `Ester-Studio-v2.2.3-Setup.exe` 时请选择一个**全新目录**（不要覆盖原 `2.2.1` 文件夹），并在向导第 2 页勾选「从已有 Ester Studio 目录导入数据与环境」指向原目录，已下载的神经网络势环境、模型权重、设置与 MCP 授权会直接无损迁入（同盘硬链接零额外占盘，原 `2.2.1` 文件夹完好保留）。
 
 | 类别 | 包含与配置方式 | 说明 |
 | :--- | :--- | :--- |
-| **随包内置** | `GFN0/1/2-xTB`、`GFN-FF` | 解压即算结构预优化、指尖形变、构象、波函数与基础势能面 |
-| **按需一键装** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE-MH-1` / `AnySolv` | 在选型器或「全局设置 → 工具与文件」按需下载共享运行库与权重（SHA-256 校验） |
-| **外部程序** | `Multiwfn`、`Gaussian`、`ORCA`、`g-xTB`、用户自导 `MACE-POLAR` | 在设置里指定本机路径或导入本地权重；`g-xTB` 请从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取 |
+| **安装内置** | `GFN0/1/2-xTB`、`GFN-FF` | 装好即算结构预优化、指尖形变、构象、波函数与基础势能面 |
+| **按需一键装** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | 在选型器或「全局设置 → 工具与文件」按需下载共享运行库与权重（支持国内镜像竞速、SHA-256 校验，激活后自动清缓存省约 2.7 GB；`ORB-v3` 与 `AIMNet2` 亦支持本地导入） |
+| **用户自导权重 / 外部程序** | `MACE-MH-1`、`MACE-POLAR-1-M`、`Multiwfn`、`Gaussian`、`ORCA`、`g-xTB` | `MACE-MH-1` 与 `MACE-POLAR-1-M` 采用 ASL 学术许可，不内置亦不代托管，在卡片上游官方页（`MACE-MH-1` 附 GitHub 与 `hf-mirror` 链接）下载原版权重后本地校验导入；外部程序在设置里指定本机路径，`g-xTB` 请从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取 |
 
-- **项目兼容与自动更新**：完整兼容 2.x 旧版 `.es` 项目；内置带签名校验的便携自动更新。
-- **完整源码**：本仓库为介绍与发行门户，完整产品源码发布在独立附件 [`Ester-Studio-v2.2.1-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-source-code.zip)。
+- **轻量单包更新与项目兼容**：完整兼容 2.x 旧版 `.es` 项目；内置带 Ed25519 签名校验的自动更新，在线仅按区间拉取变动层并支持断点续传，重启切版本约 0.3 秒；内网或跨机用户也可下载单个 [`Ester-Studio-v2.2.3-update.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-update.zip) 在「全局设置 → 自动更新 → 本地更新包」免解压直选升级。
+- **完整源码**：本仓库为介绍与发行门户，完整产品源码发布在独立附件 [`Ester-Studio-v2.2.3-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-source-code.zip)。
 
 [所有历史版本](https://github.com/Ahey1/Ester-Studio/releases) · [B 站教程与实录](https://space.bilibili.com/3493133310495553) · [问题反馈与建议](https://github.com/Ahey1/Ester-Studio/issues)
 
@@ -281,19 +283,19 @@
 
 发表论文时请写明实际使用的 Ester Studio 版本及所用于的步骤，并同时引用研究中使用的量化方法、神经网络势模型、外部程序与数据来源（软件右上角「导出文献」可一键核对与补录条目）。
 
-> Zhang, Z. *Ester Studio*, version 2.2.1 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1
+> Zhang, Z. *Ester Studio*, version 2.2.3 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.3
 
 ```bibtex
 @software{zhang2026esterstudio,
   author  = {Zhang, Zixuan},
   title   = {Ester Studio},
-  version = {2.2.1},
+  version = {2.2.3},
   year    = {2026},
-  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1}
+  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.3}
 }
 ```
 
-Ester Studio 2.2.1 **非商业用途免费、源码公开**，商业用途须事先取得作者书面许可。条款见 [LICENSE.txt](LICENSE.txt)，第三方组件与模型权重沿用各自许可。
+Ester Studio 2.2.3 **非商业用途免费、源码公开**，商业用途须事先取得作者书面许可。条款见 [LICENSE.txt](LICENSE.txt)，第三方组件与模型权重沿用各自许可。
 
 作者 **Zixuan Zhang** · 许可事务 `ddwz@sciyue.cn`
 
