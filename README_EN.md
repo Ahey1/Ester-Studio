@@ -9,9 +9,9 @@
 2D/3D &amp; Crystal Modeling · Live Fingertip Physics · Millisecond ML Potentials · Conformers &amp; PES · `.cub` &amp; Wavefunction Plotting · Built-in AI Assistant, MCP &amp; Skill
 
 <p>
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-Windows-x64.zip"><strong>Download Windows Portable (v2.2.1)</strong></a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.2/Ester-Studio-v2.2.2-Setup.exe"><strong>Download Windows Installer (v2.2.2)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1">Release Notes &amp; SHA-256</a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.2">Release Notes &amp; SHA-256</a>
   &nbsp;&middot;&nbsp;
   <a href="https://space.bilibili.com/3493133310495553">Video Demos</a>
   &nbsp;&middot;&nbsp;
@@ -20,7 +20,7 @@
   <a href="README.md">简体中文</a>
 </p>
 
-<p><sub>Source Available · Free for Non-Commercial Use · Portable Windows x64 · Bundled GFN0/1/2-xTB &amp; GFN-FF · On-Demand 102-Element ML Potentials</sub></p>
+<p><sub>Source Available · Free for Non-Commercial Use · One-Click Windows x64 Installer (No Admin) · Bundled GFN0/1/2-xTB &amp; GFN-FF · On-Demand 102-Element ML Potentials</sub></p>
 
 </div>
 
@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-hero-light.png">
-    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.1 adaptive light and dark workbench">
+    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.2 adaptive light and dark workbench">
   </picture>
 </p>
 
@@ -36,7 +36,7 @@
 | :--- | :--- |
 | **Modeling &amp; Input Prep** | 2D sketch or offline image-to-3D and periodic cell editing; live fiber-optic linked Gaussian and ORCA input generation |
 | **Live Fingertip Physics** | Grab atoms or groups for 40 ms live relaxation, or attach pN forces, springs, and soft boundaries for mechanical deformation |
-| **Bundled xTB + Local ML Potentials** | Bundled `GFN0/1/2-xTB` &amp; `GFN-FF`; on-demand `AIMNet2`, `OrbMol-v2`, `PET-MAD`, `ORB-v3`, and `MACE` (102 elements, down to 1.1 ms) plus `AnySolv` solvation |
+| **Bundled xTB + Local ML Potentials** | Bundled `GFN0/1/2-xTB` &amp; `GFN-FF`; on-demand or local-import `AIMNet2`, `OrbMol-v2`, `PET-MAD`, `ORB-v3`, and `MACE` (102 elements, down to 1.1 ms) plus `AnySolv` solvation |
 | **Conformers &amp; PES** | Combined sampling, batch optimization, and clustering (fault-tolerant); internal scans, CI-NEB, FSM, double-ended GSM, TS, and synced IRC playback |
 | **Wavefunction, `.cub` &amp; Publication Plots** | 50+ Multiwfn real-space functions, multi-cube math (Δρ), 2D filled contours, 1D profiles, ESP / IRI / Hirshfeld, 3D style presets, spectra insets, and auto citations |
 | **Built-in AI Assistant, MCP &amp; Skill** | Drive real modeling, optimization, TS search, and plotting via natural language; includes 120+ native MCP tools and an installable Ester Studio Skill for external agents |
@@ -48,7 +48,7 @@
 
 Build molecules and periodic unit cells in 3D, sketch 2D structures or convert structure images offline into 3D guesses, and export Gaussian or ORCA inputs straight from the active geometry without copying coordinates by hand.
 
-When shaping flexible structures or testing mechanical strain, switch to **Fingertip Modeling**. A warm xTB or neural-network potential stays alive behind the viewport: drag an atom, group, or internal coordinate (bond, angle, dihedral), and the rest of the molecule relaxes live within a **40 ms interactive budget**, then converges when you release. Drop 3D force arrows (constant pN force or eV/Å² springs) and planar, spherical, or cylindrical soft walls into the scene, snap walls magnetically to target atoms, and run staged optimization or steered MD.
+When shaping flexible structures or testing mechanical strain, switch to **Fingertip Modeling**. A warm xTB or neural-network potential stays alive behind the viewport: hold `Ctrl + Middle-Click` to drag an atom, group, or internal coordinate (bond, angle, dihedral), and the rest of the molecule relaxes live within a **40 ms interactive budget**, then converges when you release. Drop 3D force arrows (constant pN force or eV/Å² springs) and planar, spherical, or cylindrical soft walls into the scene, snap walls magnetically to target atoms, and run staged optimization or steered MD.
 
 <p align="center">
   <img src="docs/images/v221/v221-fingertip-demo.gif" width="100%" alt="Live 3D force handle dragging and magnetic soft wall snapping">
@@ -102,14 +102,14 @@ When shaping flexible structures or testing mechanical strain, switch to **Finge
 
 Out of the box, bundled `GFN0/1/2-xTB` and `GFN-FF` handle pre-optimization, batch conformer search (failed conformers log and skip without stalling the batch), and PES workflows including internal scans, CI-NEB, FSM, double-ended GSM, TS refinement, and IRC playback.
 
-For DFT-level surrogate accuracy at desktop speed, the v2.2.1 archive ships with **zero pre-bundled multi-gigabyte weights**. Pick only the models you need inside the selector (SHA-256 verified, sharing one local runtime), covering **102 elements (H–No)** plus **`AnySolv`** and **`Δ-ALPB`** implicit solvation.
+For DFT-level surrogate accuracy at desktop speed, the installer ships with **zero pre-bundled multi-gigabyte weights**. Download or import only the models you need inside the selector (SHA-256 verified, sharing one local runtime), covering **102 elements (H–No)** plus **`AnySolv`** and **`Δ-ALPB`** implicit solvation.
 
 | Model | Target Chemistry &amp; Reference Level | Elements | Charge / Spin | Warm E/G (RTX 5080, 10→1200 atoms) |
 | :--- | :--- | :--- | :---: | ---: |
 | **AIMNet2 General / NSE / rxn** | Organics, radicals &amp; CHNO reactions · `(U)ωB97M-D3/def2-TZVPP` | 14 main-group (CHNO for rxn) | `q` / `M` | **1.1 – 6.2 ms** (12-atom analytic Hessian `0.14 s`) |
 | **OrbMol-v2** | Ions, non-covalent complexes, polymers, TM/Ln · `ωB97M-V/def2-TZVPD` | 83 elements (H–Bi) | `q` / `M` | **7.0 – 66.4 ms** (native functional match for `AnySolv`) |
 | **PET-MAD-1.6 XS** | Fixed periodic cells &amp; isolated structures · all-electron `r²SCAN` (default D3(BJ)) | **102 elements (H–No)** | Fixed | **4.2 – 19.6 ms** (`~60 ms` at 4,096 atoms) |
-| **ORB-v3 OMat / MACE-MH-1** | Inorganic bulk, defects, dry MOFs, catalytic slabs · `PBE(+U)` / `RPBE` | 89 elements (H–Bi, Ac–Pu) | Fixed | **5.7 – 196.0 ms** (default matched D3, toggleable) |
+| **ORB-v3 OMat / MACE-MH-1** | Inorganic bulk, defects, dry MOFs, catalytic slabs · `PBE(+U)` / `RPBE` | 89 elements (H–Bi, Ac–Pu) | Fixed | **5.7 – 196.0 ms** (default matched D3; local import for MACE) |
 | **MACE-POLAR-1-M** | Molecular crystals, periodic water, polarized phases · `ωB97M-V` | 83 elements (H–Bi) | **Cell `q` / `M`** | **65.8 – 299.0 ms** (user-imported weights) |
 
 <sub>Measured on Windows 11 + RTX 5080 (warm resident broker median E/G latency). AIMNet2-rxn reaches ~409 ms at 1,200 atoms; MACE-POLAR peaks near 15.5 GiB VRAM at 1,200 atoms.</sub>
@@ -250,7 +250,7 @@ Keep volumetric post-processing and figure polishing in one place instead of cha
 ## 4. Built-in AI Assistant, MCP / Skill &amp; Adaptive UI
 
 - **Built-in AI Assistant**: Connect major LLM providers inside the app and share the exact same model store, settings, and undo history as manual clicks. Ask in plain language to build structures, optimize, screen conformers, locate TS/IRC endpoints, compute wavefunctions, and render ESP surfaces.
-- **Native MCP (120+ Tools) &amp; Standalone Skill**: Exposes 120+ native MCP tools and ships with an installable **Ester Studio Skill** archive so external agents (such as Claude Code, Codex, or Antigravity) can drive full scientific workflows directly.
+- **Native MCP (120+ Tools) &amp; Standalone Skill**: Exposes 120+ native MCP tools and ships with an installable **Ester Studio Skill** archive (showing the bundled Skill version with one-click sync prompt copy) so external agents such as Claude Code, Codex, or Antigravity can drive full scientific workflows directly.
 - **8 Light &amp; Dark Themes + 7 Tunable Motion Packs + Fiber Beam**: Ships in `Spatial` light mode alongside `Celadon`, `Mint`, `Fog`, `Glacier`, `Bento`, `Aurora`, `Precision`, and matte three-tier **Dark Studio**. Motion defaults to `Calm` for long sessions, while hovering Gaussian/ORCA input cards casts a live cross-seam fiber beam straight to the matching keyword line.
 
 <p align="center">
@@ -262,16 +262,18 @@ Keep volumetric post-processing and figure polishing in one place instead of cha
 
 ## Download &amp; Setup
 
-Extract the [Windows x64 portable archive (v2.2.1)](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-Windows-x64.zip) and launch **`Ester-Studio.exe`**. No installer, Python setup, or WSL is required.
+Run the [Windows x64 installer (v2.2.2)](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.2/Ester-Studio-v2.2.2-Setup.exe) for a one-click setup with **no admin rights**, Python setup, or WSL required.
+
+> **Upgrading from v2.2.1**: Pick a **fresh folder** in `Ester-Studio-v2.2.2-Setup.exe` (do not overwrite your `2.2.1` folder), then check **"Import data and environments from an existing Ester Studio directory"** on Step 2 and point to your `2.2.1` directory. Installed ML runtimes, weights, settings, and MCP credentials migrate via same-drive hard links with zero extra disk usage while keeping `2.2.1` intact.
 
 | Tier | Programs &amp; Models | Notes |
 | :--- | :--- | :--- |
-| **Bundled** | `GFN0/1/2-xTB`, `GFN-FF` | Ready out of the box for pre-opt, fingertip mode, conformers, wavefunctions, and PES |
-| **On-Demand** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `MACE-MH-1` / `AnySolv` | Download shared runtime &amp; weights from the picker or **Settings → Tools &amp; Files** (SHA-256 verified) |
-| **External** | `Multiwfn`, `Gaussian`, `ORCA`, `g-xTB`, user `MACE-POLAR` weights | Point Settings to local binaries or imported weights; get `g-xTB` from [official releases](https://github.com/grimme-lab/g-xtb/releases) |
+| **Bundled** | `GFN0/1/2-xTB`, `GFN-FF` | Ready after install for pre-opt, fingertip mode, conformers, wavefunctions, and PES |
+| **On-Demand** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | Download shared runtime &amp; weights from the picker or **Settings → Tools &amp; Files** (SHA-256 verified, domestic mirror racing, ~2.7 GB cache cleanup after activation; `ORB-v3` and `AIMNet2` also support local import) |
+| **User-Imported Weights &amp; External Tools** | `MACE-MH-1`, `MACE-POLAR-1-M`, `Multiwfn`, `Gaussian`, `ORCA`, `g-xTB` | `MACE-MH-1` and `MACE-POLAR-1-M` use the academic ASL license and are neither bundled nor hosted; download official weights from the upstream links in the model card (GitHub &amp; `hf-mirror` provided for `MACE-MH-1`) and verify/import locally. Point Settings to local binaries; get `g-xTB` from [official releases](https://github.com/grimme-lab/g-xtb/releases) |
 
-- **Compatibility &amp; Updates**: Opens existing 2.x `.es` projects and includes signed portable updates.
-- **Full Source Code**: Download the complete source snapshot from [`Ester-Studio-v2.2.1-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.1/Ester-Studio-v2.2.1-source-code.zip).
+- **Lightweight Updates &amp; Compatibility**: Opens existing 2.x `.es` projects. Built-in Ed25519-verified updates fetch only changed layers by byte range with resume support (~0.3 s switch on restart), or pick [`Ester-Studio-v2.2.2-update.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.2/Ester-Studio-v2.2.2-update.zip) offline under **Settings → Auto Update → Local Update Package**.
+- **Full Source Code**: Download the complete matching source archive from [`Ester-Studio-v2.2.2-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.2/Ester-Studio-v2.2.2-source-code.zip).
 
 [All Releases](https://github.com/Ahey1/Ester-Studio/releases) · [Video Demos (Bilibili)](https://space.bilibili.com/3493133310495553) · [Issues &amp; Feedback](https://github.com/Ahey1/Ester-Studio/issues)
 
@@ -281,19 +283,19 @@ Extract the [Windows x64 portable archive (v2.2.1)](https://github.com/Ahey1/Est
 
 When publishing work using Ester Studio, state the version and the step performed, and cite the software alongside the underlying methods, ML potentials, external binaries, and structure sources (check entries via **Export Citations** in the top-right corner).
 
-> Zhang, Z. *Ester Studio*, version 2.2.1 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1
+> Zhang, Z. *Ester Studio*, version 2.2.2 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.2
 
 ```bibtex
 @software{zhang2026esterstudio,
   author  = {Zhang, Zixuan},
   title   = {Ester Studio},
-  version = {2.2.1},
+  version = {2.2.2},
   year    = {2026},
-  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.1}
+  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.2}
 }
 ```
 
-Ester Studio 2.2.1 is **source-available and free for non-commercial use**. Commercial use requires prior written permission from the author. See [LICENSE.txt](LICENSE.txt); third-party components and model weights follow their own licenses.
+Ester Studio 2.2.2 is **source-available and free for non-commercial use**. Commercial use requires prior written permission from the author. See [LICENSE.txt](LICENSE.txt); third-party components and model weights follow their own licenses.
 
 Author: **Zixuan Zhang** · Licensing: `ddwz@sciyue.cn`
 
