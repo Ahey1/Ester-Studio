@@ -9,9 +9,9 @@
 2D/3D &amp; Crystal Modeling · Live Fingertip Physics · Millisecond ML Potentials · Conformers &amp; PES · `.cub` &amp; Wavefunction Plotting · Built-in AI Assistant, MCP &amp; Skill
 
 <p>
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.4/Ester-Studio-v2.2.4-Setup.exe"><strong>Download Windows Installer (v2.2.4)</strong></a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.5/Ester-Studio-v2.2.5-Setup.exe"><strong>Download Windows Installer (v2.2.5)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.4">Release Notes &amp; SHA-256</a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.5">Release Notes &amp; SHA-256</a>
   &nbsp;&middot;&nbsp;
   <a href="https://space.bilibili.com/3493133310495553">Video Demos</a>
   &nbsp;&middot;&nbsp;
@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-hero-light.png">
-    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.4 adaptive light and dark workbench">
+    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.5 adaptive light and dark workbench">
   </picture>
 </p>
 
@@ -262,9 +262,9 @@ Keep volumetric post-processing and figure polishing in one place instead of cha
 
 ## Download &amp; Setup
 
-Run the [Windows x64 installer (v2.2.4)](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.4/Ester-Studio-v2.2.4-Setup.exe) for a one-click setup with **no admin rights**, Python setup, or WSL required.
+Run the [Windows x64 installer (v2.2.5)](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.5/Ester-Studio-v2.2.5-Setup.exe) for a one-click setup with **no admin rights**, Python setup, or WSL required.
 
-> **Upgrading from v2.2.1 or earlier**: Download and run **`Ester-Studio-v2.2.4-Setup.exe`** above (**do not download `update.zip`**, which only applies once you are on the `2.2.4+` installer layout). Pick a **fresh folder** (do not overwrite your `2.2.1` folder), then check **"Import data and environments from an existing Ester Studio directory"** on Step 2 and point to your `2.2.1` directory. Installed ML runtimes, weights, settings, and MCP credentials migrate via same-drive hard links with zero extra disk usage while keeping `2.2.1` intact. Future `2.2.5+` releases will then update in-app automatically.
+> **Upgrading from v2.2.1 or earlier**: Download and run **`Ester-Studio-v2.2.5-Setup.exe`** above (**do not download `update.zip`**, which only applies once you are on the `2.2.5+` installer layout). Pick a **fresh folder** (do not overwrite your `2.2.1` folder), then check **"Import data and environments from an existing Ester Studio directory"** on Step 2 and point to your `2.2.1` directory. Installed ML runtimes, weights, settings, and MCP credentials migrate via same-drive hard links with zero extra disk usage while keeping `2.2.1` intact. Future `2.2.6+` releases will then update in-app automatically.
 
 | Tier | Programs &amp; Models | Notes |
 | :--- | :--- | :--- |
@@ -272,7 +272,7 @@ Run the [Windows x64 installer (v2.2.4)](https://github.com/Ahey1/Ester-Studio/r
 | **On-Demand** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | Download shared runtime &amp; weights from the picker or **Settings → Tools &amp; Files** (SHA-256 verified, domestic mirror racing, ~2.7 GB cache cleanup after activation; `ORB-v3` and `AIMNet2` also support local import) |
 | **User-Imported Weights &amp; External Tools** | `MACE-MH-1`, `MACE-POLAR-1-M`, `Multiwfn`, `Gaussian`, `ORCA`, `g-xTB` | `MACE-MH-1` and `MACE-POLAR-1-M` use the academic ASL license and are neither bundled nor hosted; download official weights from the upstream links in the model card (GitHub &amp; `hf-mirror` provided for `MACE-MH-1`) and verify/import locally. Point Settings to local binaries; get `g-xTB` from [official releases](https://github.com/grimme-lab/g-xtb/releases) |
 
-- **Future Lightweight Updates &amp; Compatibility**: Opens existing 2.x `.es` projects. Once installed via `Setup.exe`, future `2.2.5+` upgrades use built-in Ed25519-verified updates that fetch only changed layers by byte range with resume support (~0.3 s switch on restart), or offline via each future release's `update.zip` under **Settings → Auto Update → Local Update Package**.
+- **Future Lightweight Updates &amp; Compatibility**: Opens existing 2.x `.es` projects. Once installed via `Setup.exe`, future `2.2.6+` upgrades use built-in Ed25519-verified updates that fetch only changed layers by byte range with resume support (~0.3 s switch on restart), or offline via each future release's `update.zip` under **Settings → Auto Update → Local Update Package**.
 - **Full Source Code**: Download the complete matching source archive from [`Ester-Studio-v2.2.3-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-source-code.zip).
 
 [All Releases](https://github.com/Ahey1/Ester-Studio/releases) · [Video Demos (Bilibili)](https://space.bilibili.com/3493133310495553) · [Issues &amp; Feedback](https://github.com/Ahey1/Ester-Studio/issues)
@@ -283,19 +283,19 @@ Run the [Windows x64 installer (v2.2.4)](https://github.com/Ahey1/Ester-Studio/r
 
 When publishing work using Ester Studio, state the version and the step performed, and cite the software alongside the underlying methods, ML potentials, external binaries, and structure sources (check entries via **Export Citations** in the top-right corner).
 
-> Zhang, Z. *Ester Studio*, version 2.2.4 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.4
+> Zhang, Z. *Ester Studio*, version 2.2.5 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.5
 
 ```bibtex
 @software{zhang2026esterstudio,
   author  = {Zhang, Zixuan},
   title   = {Ester Studio},
-  version = {2.2.4},
+  version = {2.2.5},
   year    = {2026},
-  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.4}
+  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.5}
 }
 ```
 
-Ester Studio 2.2.4 is **source-available and free for non-commercial use**. Commercial use requires prior written permission from the author. See [LICENSE.txt](LICENSE.txt); third-party components and model weights follow their own licenses.
+Ester Studio 2.2.5 is **source-available and free for non-commercial use**. Commercial use requires prior written permission from the author. See [LICENSE.txt](LICENSE.txt); third-party components and model weights follow their own licenses.
 
 Author: **Zixuan Zhang** · Licensing: `ddwz@sciyue.cn`
 

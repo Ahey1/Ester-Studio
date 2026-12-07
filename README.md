@@ -9,9 +9,9 @@
 2D/3D 与晶体建模 · 指尖实时物理操控 · 毫秒级神经网络势 · 构象与反应路径 · `.cub` 与波函数绘图 · 内置 AI 助手 / MCP / Skill
 
 <p>
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.4/Ester-Studio-v2.2.4-Setup.exe"><strong>下载 Windows 安装程序 (v2.2.4)</strong></a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.5/Ester-Studio-v2.2.5-Setup.exe"><strong>下载 Windows 安装程序 (v2.2.5)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.4">更新说明与校验</a>
+  <a href="https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.5">更新说明与校验</a>
   &nbsp;&middot;&nbsp;
   <a href="https://space.bilibili.com/3493133310495553">B 站演示视频</a>
   &nbsp;&middot;&nbsp;
@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/v221/v221-hero-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="docs/images/v221/v221-hero-light.png">
-    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.4 昼夜自适应主工作台">
+    <img src="docs/images/v221/v221-hero-light.png" width="100%" alt="Ester Studio v2.2.5 昼夜自适应主工作台">
   </picture>
 </p>
 
@@ -262,9 +262,9 @@
 
 ## 下载与使用
 
-下载 [Windows x64 安装程序（v2.2.4）](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.4/Ester-Studio-v2.2.4-Setup.exe) 运行即可一键完成安装，**免管理员权限**、免配 Python，也不依赖 WSL。
+下载 [Windows x64 安装程序（v2.2.5）](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.5/Ester-Studio-v2.2.5-Setup.exe) 运行即可一键完成安装，**免管理员权限**、免配 Python，也不依赖 WSL。
 
-> **从 v2.2.1 或更早版本升级（必读）**：请直接下载运行上方的 **`Ester-Studio-v2.2.4-Setup.exe`**（**请勿下载 `update.zip`**，旧便携版不支持用 `update.zip` 升级）。安装时选择一个**全新目录**（不要覆盖原 `2.2.1` 文件夹），并在向导第 2 页勾选「从已有 Ester Studio 目录导入数据与环境」指向原目录，已下载的神经网络势环境、模型权重、设置与 MCP 授权会直接无损迁入（同盘硬链接零额外占盘，原 `2.2.1` 文件夹完好保留）。完成本次安装后，后续 `2.2.5+` 版本即可直接在软件内一键自动更新。
+> **从 v2.2.1 或更早版本升级（必读）**：请直接下载运行上方的 **`Ester-Studio-v2.2.5-Setup.exe`**（**请勿下载 `update.zip`**，旧便携版不支持用 `update.zip` 升级）。安装时选择一个**全新目录**（不要覆盖原 `2.2.1` 文件夹），并在向导第 2 页勾选「从已有 Ester Studio 目录导入数据与环境」指向原目录，已下载的神经网络势环境、模型权重、设置与 MCP 授权会直接无损迁入（同盘硬链接零额外占盘，原 `2.2.1` 文件夹完好保留）。完成本次安装后，后续 `2.2.6+` 版本即可直接在软件内一键自动更新。
 
 | 类别 | 包含与配置方式 | 说明 |
 | :--- | :--- | :--- |
@@ -272,7 +272,7 @@
 | **按需一键装** | `AIMNet2` / `OrbMol-v2` / `PET-MAD` / `ORB-v3` / `AnySolv` | 在选型器或「全局设置 → 工具与文件」按需下载共享运行库与权重（支持国内镜像竞速、SHA-256 校验，激活后自动清缓存省约 2.7 GB；`ORB-v3` 与 `AIMNet2` 亦支持本地导入） |
 | **用户自导权重 / 外部程序** | `MACE-MH-1`、`MACE-POLAR-1-M`、`Multiwfn`、`Gaussian`、`ORCA`、`g-xTB` | `MACE-MH-1` 与 `MACE-POLAR-1-M` 采用 ASL 学术许可，不内置亦不代托管，在卡片上游官方页（`MACE-MH-1` 附 GitHub 与 `hf-mirror` 链接）下载原版权重后本地校验导入；外部程序在设置里指定本机路径，`g-xTB` 请从[官方发布页](https://github.com/grimme-lab/g-xtb/releases)获取 |
 
-- **后续版本轻量更新与项目兼容**：完整兼容 2.x 旧版 `.es` 项目；通过 `Setup.exe` 装好 `2.2.4` 新架构后，未来升 `2.2.5+` 时内置带 Ed25519 签名校验的自动更新（在线仅按区间拉取变动层并支持断点续传，重启切版本约 0.3 秒；内网机器届时也可下载后续版本的 `update.zip` 在「全局设置 → 自动更新 → 本地更新包」免解压升级）。
+- **后续版本轻量更新与项目兼容**：完整兼容 2.x 旧版 `.es` 项目；通过 `Setup.exe` 装好 `2.2.5` 新架构后，未来升 `2.2.6+` 时内置带 Ed25519 签名校验的自动更新（在线仅按区间拉取变动层并支持断点续传，重启切版本约 0.3 秒；内网机器届时也可下载后续版本的 `update.zip` 在「全局设置 → 自动更新 → 本地更新包」免解压升级）。
 - **完整源码**：本仓库为介绍与发行门户，完整产品源码发布在独立附件 [`Ester-Studio-v2.2.3-source-code.zip`](https://github.com/Ahey1/Ester-Studio/releases/download/v2.2.3/Ester-Studio-v2.2.3-source-code.zip)。
 
 [所有历史版本](https://github.com/Ahey1/Ester-Studio/releases) · [B 站教程与实录](https://space.bilibili.com/3493133310495553) · [问题反馈与建议](https://github.com/Ahey1/Ester-Studio/issues)
@@ -283,19 +283,19 @@
 
 发表论文时请写明实际使用的 Ester Studio 版本及所用于的步骤，并同时引用研究中使用的量化方法、神经网络势模型、外部程序与数据来源（软件右上角「导出文献」可一键核对与补录条目）。
 
-> Zhang, Z. *Ester Studio*, version 2.2.4 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.4
+> Zhang, Z. *Ester Studio*, version 2.2.5 [computer software]. GitHub, 2026. https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.5
 
 ```bibtex
 @software{zhang2026esterstudio,
   author  = {Zhang, Zixuan},
   title   = {Ester Studio},
-  version = {2.2.4},
+  version = {2.2.5},
   year    = {2026},
-  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.4}
+  url     = {https://github.com/Ahey1/Ester-Studio/releases/tag/v2.2.5}
 }
 ```
 
-Ester Studio 2.2.4 **非商业用途免费、源码公开**，商业用途须事先取得作者书面许可。条款见 [LICENSE.txt](LICENSE.txt)，第三方组件与模型权重沿用各自许可。
+Ester Studio 2.2.5 **非商业用途免费、源码公开**，商业用途须事先取得作者书面许可。条款见 [LICENSE.txt](LICENSE.txt)，第三方组件与模型权重沿用各自许可。
 
 作者 **Zixuan Zhang** · 许可事务 `ddwz@sciyue.cn`
 
