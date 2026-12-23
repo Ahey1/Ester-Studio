@@ -279,6 +279,15 @@
 
 ---
 
+### 社区移植版本（非官方社区维护）
+
+以下版本均由社区成员独立修改与维护，**非官方发行，未获得原作者审核、科学验证或商业认可**；使用与分发请遵循各版本说明及本仓库 `LICENSE.txt` 的许可与声明要求：
+
+- **[Lactone Studio](https://github.com/mcardZH/Lactone-Studio)**（维护者 [`mcardZH`](https://github.com/mcardZH)）：跨平台（macOS arm64/x64、Windows、Linux）非官方修改版，内置自包含 Python、原生 xTB、MolVec OCR 与跨平台 MCP 集成，安装包见其 [Releases](https://github.com/mcardZH/Lactone-Studio/releases)；维护者已在 [Issue #1](https://github.com/Ahey1/Ester-Studio/issues/1) 中向社区报备。
+- **Ester Studio macOS arm64 社区移植**（维护者 [`KevinLu0713`](https://github.com/KevinLu0713)，基于官方 `v2.2.7`）：面向 Apple Silicon 的轻量移植（内嵌 Python 3.12 / RDKit 建模环境，支持 SSH / SSH+Slurm 远程 Linux 任务），对应源码与安装包见其[源码仓库](https://github.com/KevinLu0713/Ester-Studio-Mac)及 [Release](https://github.com/KevinLu0713/Ester-Studio-Mac/releases/tag/v2.2.7-kmac.1)。
+
+---
+
 ## 引用与许可
 
 发表论文时请写明实际使用的 Ester Studio 版本及所用于的步骤，并同时引用研究中使用的量化方法、神经网络势模型、外部程序与数据来源（软件右上角「导出文献」可一键核对与补录条目）。
